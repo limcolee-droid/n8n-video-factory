@@ -1,0 +1,10 @@
+node_modules/
+.env
+dist/
+*.mp4
+*.mp3
+*.wav
+*.m4a
+images/
+whisper/
+temp*/
